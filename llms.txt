@@ -1,0 +1,81 @@
+# PDR Technology
+
+> Information technology company in Sarolangun, Jambi, Indonesia, founded by Lamhot Simamora, S.Kom. Services: CCTV, internet networks, servers, websites, software, drone services and IT consulting.
+
+- Website (Indonesian): https://www.pdrtechnology.net/
+- Website (English): https://www.pdrtechnology.net/en/
+- WhatsApp: +62 813-9945-3242
+- Email: admin@pdrtechnology.net
+- Address: Desa Tanjung, Bathin VIII, Sarolangun, Jambi, Indonesia
+- Map: https://maps.app.goo.gl/PPqVA9wutHiiWKSy8
+
+## Services
+- CCTV installation: We survey the weak spots, choose camera positions, run the cabling and set up the recorder so you can open footage from your phone whenever you need it. Includes: Fixed and pan-tilt (PTZ) cameras; DVR/NVR recorders and storage setup; Remote viewing on your phone.
+- Internet networks: We design, build and maintain networks from the core to the customer’s home: GPON fiber, long-distance radio links between hills, and MikroTik router configuration. Includes: FTTH/GPON: OLT, ODP, splitters, ONU; Point-to-point radio links beyond 13 km; MikroTik: PPPoE, bandwidth control, dual-ISP balancing; WiFi for offices, schools and neighbourhood ISPs.
+- Servers and hosting: From a small office server to application hosting: we install the system, secure it with SSL, configure domains and plan backup power so it stays on. Includes: Linux, Apache, Node.js, PHP; MySQL and PostgreSQL; Domains, subdomains, SSL certificates; UPS, ATS and DC power for equipment.
+- Website development: We build websites that are clear, quick to open and easy to find in search, with an admin panel so you can change the content yourself. Includes: Company profiles and landing pages; Online shops and product catalogues; Information systems with admin panels.
+- Software development: When off-the-shelf software does not fit, we build it: point of sale, payroll, attendance, network monitoring, and camera-based image recognition. Includes: Web: Laravel, Node.js, Python, Vue 3; Android: Kotlin, Java, Cordova; Desktop: C#.NET, VB.NET, Rust; APIs and system integration.
+- Drone services: We fly drones to show what cannot be seen from the ground: plantation boundaries and condition, project progress, and event coverage. Includes: Aerial photo and video, including editing; Oil palm block and area mapping; Live drone video streamed to a website.
+- IT consulting: We help you size requirements, choose equipment and draft a budget, or audit an existing network and find the source of its faults. Includes: Network design and fiber link budgets; Equipment and installation budgeting; Audits and repair of running networks.
+
+## Projects
+- PDRNet: A MikroTik monitoring dashboard: traffic, active customers and faults on one screen. (Node.js, MySQL, Vue 3)
+- FTTH Network Map: Draw fiber routes and splitter points on a map, then calculate cable length and signal loss. (PHP, Leaflet, Vue)
+- SawitScan: Counts oil palm fruit bunches and tells ripe from unripe through a phone camera. (Python, OpenCV, Flask)
+- Lintas: Ride, food and parcel delivery for Sarolangun, with maps and nearest-driver matching. (Laravel, MySQL, Vue 3)
+- PDR Meet: Video meetings in the browser with chat, screen sharing and link invitations. (WebRTC, Node.js, Socket.IO)
+- PDR SkyLink: Streams a drone camera live to a website from a small Raspberry Pi server. (RTMP, WebRTC, Node.js)
+- PPPoE Monitor: Track internet customers and issue monthly bills
+- ONU Signal Monitor: Watch fiber signal strength per customer
+- PDR Topology: Draw network topologies with drag and drop
+- Ping Monitor: Log network outages around the clock
+- NetVault: Inventory of OLT, Ubiquiti and MikroTik devices
+- OptiCalc: Fiber optic attenuation calculator
+- POS Cashier: Sales, stock, purchasing and store reports
+- Payroll Project: Daily wages per project
+- PDRCloud: Online file storage and sharing
+- OTOPRIMA: Catalogue for new and used cars
+- B2C Online Store: Online shopping with a full admin panel
+- Invoice Generator: Create and print invoices to PDF
+- PDR Panel: Hosting and domain control panel
+- SIAKAD: Campus system: enrolment, grades, admissions
+- Cendekia LMS: Online learning and exams with a question bank
+- Student QR Attendance: Check in by scanning a QR code on a phone
+- Village Profile CMS: Village information site staff can update
+- SiTBC: Disease mapping at sub-district level
+- Queue System: Ticket numbers with automatic voice calls
+- SawitMap: Map oil palm blocks from drone photos
+- PDR Lensa: Identify objects by camera and look them up
+- NOTA: A musical instrument played with hand gestures
+- DentaScan: Helps dentists mark findings on photos
+- PDR Chat: Private and group chat with encryption
+- PDR Stream: Video streaming with quality options
+- PDR Sound: Music streaming player
+- PDR Cut: Video editor with output up to 4K
+- Gayaku: Photobooth in the browser
+- PDR Browser: Lightweight Windows and Linux browser written in Rust
+- PDR Start: Start menu replacement with system monitoring
+- PDR Remote: Control Windows computers remotely
+- AAB to APK: Convert Android app files on the phone itself
+
+## Founder
+Lamhot Simamora, S.Kom. Bachelor's degree in Informatics Engineering, Universitas Dinamika Bangsa Jambi. Microsoft Technology Associate (MTA). Previously backend developer at PT Indonusa Persada.
+- GitHub: https://github.com/lamhotsimamora
+- YouTube: https://www.youtube.com/coretancode
+- Blog: https://coretancode.wordpress.com
+
+## Questions
+### What is PDR Technology?
+PDR Technology is an information technology business in Sarolangun, Jambi, Indonesia, founded by Lamhot Simamora, S.Kom. It provides CCTV, internet networks, websites, servers, software, drone services and IT consulting.
+
+### Where does PDR Technology work?
+On-site work such as CCTV, networking and drone flights centres on Sarolangun and the surrounding Jambi province. Websites, software, servers and consulting can be delivered remotely to clients anywhere.
+
+### Do you work with companies outside Indonesia?
+Yes. We are open to remote software development, subcontracting, and on-site network work in Jambi. Send your request in English or Indonesian using the form on this page.
+
+### How do I request a quote?
+Fill in the partnership form, send a WhatsApp message to +62 813-9945-3242, or email admin@pdrtechnology.net. Include the type of work, location and target date. We price the job once the requirements are clear.
+
+### Which technologies do you use?
+For software: PHP (Laravel, CodeIgniter), Node.js, Python, Vue 3, Kotlin, Java, C#.NET and VB.NET. For networks: MikroTik, Ubiquiti, C-Data OLTs and GPON fiber.
